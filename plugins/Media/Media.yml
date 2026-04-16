@@ -1,0 +1,10 @@
+name: Media
+description: Adds a mixed Media page that browses scenes and images together.
+version: 0.1.3
+url: https://github.com/stashapp/CommunityScripts
+ui:
+  requires: []
+  javascript:
+    - media.js
+  css:
+    - media.css
